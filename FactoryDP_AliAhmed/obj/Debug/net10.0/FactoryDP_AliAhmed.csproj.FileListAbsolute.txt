@@ -1,0 +1,15 @@
+C:\Users\DELL\Desktop\Adeel\Cpp\Adeel c++\FactoryDP_AliAhmed\FactoryDP_AliAhmed\bin\Debug\net10.0\FactoryDP_AliAhmed.exe
+C:\Users\DELL\Desktop\Adeel\Cpp\Adeel c++\FactoryDP_AliAhmed\FactoryDP_AliAhmed\bin\Debug\net10.0\FactoryDP_AliAhmed.deps.json
+C:\Users\DELL\Desktop\Adeel\Cpp\Adeel c++\FactoryDP_AliAhmed\FactoryDP_AliAhmed\bin\Debug\net10.0\FactoryDP_AliAhmed.runtimeconfig.json
+C:\Users\DELL\Desktop\Adeel\Cpp\Adeel c++\FactoryDP_AliAhmed\FactoryDP_AliAhmed\bin\Debug\net10.0\FactoryDP_AliAhmed.dll
+C:\Users\DELL\Desktop\Adeel\Cpp\Adeel c++\FactoryDP_AliAhmed\FactoryDP_AliAhmed\bin\Debug\net10.0\FactoryDP_AliAhmed.pdb
+C:\Users\DELL\Desktop\Adeel\Cpp\Adeel c++\FactoryDP_AliAhmed\FactoryDP_AliAhmed\obj\Debug\net10.0\FactoryDP_AliAhmed.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\Adeel\Cpp\Adeel c++\FactoryDP_AliAhmed\FactoryDP_AliAhmed\obj\Debug\net10.0\FactoryDP_AliAhmed.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\Adeel\Cpp\Adeel c++\FactoryDP_AliAhmed\FactoryDP_AliAhmed\obj\Debug\net10.0\FactoryDP_AliAhmed.AssemblyInfo.cs
+C:\Users\DELL\Desktop\Adeel\Cpp\Adeel c++\FactoryDP_AliAhmed\FactoryDP_AliAhmed\obj\Debug\net10.0\FactoryDP_AliAhmed.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\Adeel\Cpp\Adeel c++\FactoryDP_AliAhmed\FactoryDP_AliAhmed\obj\Debug\net10.0\FactoryDP_AliAhmed.dll
+C:\Users\DELL\Desktop\Adeel\Cpp\Adeel c++\FactoryDP_AliAhmed\FactoryDP_AliAhmed\obj\Debug\net10.0\refint\FactoryDP_AliAhmed.dll
+C:\Users\DELL\Desktop\Adeel\Cpp\Adeel c++\FactoryDP_AliAhmed\FactoryDP_AliAhmed\obj\Debug\net10.0\FactoryDP_AliAhmed.pdb
+C:\Users\DELL\Desktop\Adeel\Cpp\Adeel c++\FactoryDP_AliAhmed\FactoryDP_AliAhmed\obj\Debug\net10.0\FactoryDP_AliAhmed.genruntimeconfig.cache
+C:\Users\DELL\Desktop\Adeel\Cpp\Adeel c++\FactoryDP_AliAhmed\FactoryDP_AliAhmed\obj\Debug\net10.0\ref\FactoryDP_AliAhmed.dll
+C:\Users\DELL\Desktop\Adeel\Cpp\Adeel c++\FactoryDP_AliAhmed\FactoryDP_AliAhmed\obj\Debug\net10.0\FactoryD.3AC4E4BD.Up2Date
